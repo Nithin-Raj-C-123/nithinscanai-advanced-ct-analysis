@@ -1,0 +1,8 @@
+{
+  "name": "NithinScanAI - Advanced CT Analysis",
+  "description": "A medical-grade professional platform for AI-assisted lung cancer detection from CT scans, providing role-based workflows, heatmaps, detailed reports, and doctor dashboards.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
